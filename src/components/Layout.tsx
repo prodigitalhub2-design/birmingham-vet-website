@@ -30,14 +30,12 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             {/* Logo */}
-            <Link to="/" className="flex items-center space-x-2">
-              <Stethoscope className="h-8 w-8 text-primary" />
-              <div className="hidden sm:block">
-                <h1 className="text-xl font-bold text-foreground">
-                  Veterinary Specialists
-                </h1>
-                <p className="text-sm text-muted-foreground">of Birmingham</p>
-              </div>
+            <Link to="/" className="flex items-center">
+              <img 
+                src="/lovable-uploads/99ec83ba-0bb1-4605-8201-16ff020f5dc8.png" 
+                alt="VSB Veterinary Specialists of Birmingham" 
+                className="h-12 w-auto"
+              />
             </Link>
 
             {/* Desktop Navigation */}

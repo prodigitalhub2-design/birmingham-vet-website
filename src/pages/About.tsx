@@ -45,29 +45,24 @@ const About = () => {
 
   const timeline = [
     {
-      year: "2009",
+      year: "1995",
       title: "Founded",
-      description: "Dr. Sarah Mitchell opened Veterinary Specialists of Birmingham with a vision to provide exceptional pet care."
+      description: "Dr. James Milton founded our clinic, originally known as Veterinary Surgery of Birmingham, driven by a mission to provide the best surgical care possible to pets in Birmingham."
     },
     {
-      year: "2012",
+      year: "2003",
       title: "Expansion",
-      description: "Added 24/7 emergency services and expanded our team of veterinary specialists."
+      description: "Thanks to the success of our services and growing demand, we expanded and relocated to a larger facility."
     },
     {
-      year: "2016",
-      title: "Technology Upgrade",
-      description: "Invested in state-of-the-art diagnostic equipment including digital X-ray and ultrasound systems."
+      year: "2004",
+      title: "Team Growth",
+      description: "Dr. Antonio \"Tony\" Ballagas joined the team, bringing his expertise and dedication, helping to elevate the clinic's standard of care."
     },
     {
       year: "2019",
-      title: "ICU Facility",
-      description: "Opened our dedicated ICU ward with 24/7 monitoring for critical care patients."
-    },
-    {
-      year: "2024",
-      title: "Community Leader",
-      description: "Recognized as Birmingham's premier veterinary clinic with over 10,000 successful treatments."
+      title: "Multi-Specialty Referral Hospital",
+      description: "We moved to our current location at 146 Resource Center Parkway and transitioned into a full multi-specialty referral hospital, rebranding as Veterinary Specialists of Birmingham under Dr. Ballagas' leadership."
     }
   ];
 

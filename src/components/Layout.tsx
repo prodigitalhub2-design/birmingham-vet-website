@@ -98,7 +98,7 @@ const Layout = ({
               <div className="space-y-3">
                 <div className="flex items-center space-x-3">
                   <MapPin className="h-5 w-5 text-secondary" />
-                  <span>32 Bishop Street, Birmingham B15 1EP, UK</span>
+                  <span>32 Street, Birmingham B15 1EP, UK</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <Phone className="h-5 w-5 text-secondary" />

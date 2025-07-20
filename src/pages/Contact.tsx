@@ -164,15 +164,15 @@ const Contact = () => {
                             <h3 className="font-semibold text-foreground mb-1">Address</h3>
                             <p className="text-muted-foreground">Visit us in Birmingham</p>
                             <p className="text-foreground">
-                              32 Bishop Street<br />
-                              Birmingham B15 1EP<br />
-                              United Kingdom
+                              146 Resource Center Parkway<br />
+                              Birmingham, AL 35242<br />
+                              United States
                             </p>
                             <Button 
                               variant="outline" 
                               size="sm" 
                               className="mt-2"
-                              onClick={() => window.open('https://maps.google.com/?q=32+Bishop+Street+Birmingham+B15+1EP', '_blank')}
+                              onClick={() => window.open('https://maps.google.com/?q=146+Resource+Center+Parkway+Birmingham+AL+35242', '_blank')}
                             >
                               <Car className="h-4 w-4 mr-2" />
                               Get Directions
@@ -309,10 +309,10 @@ const Contact = () => {
                 Interactive Map
               </h3>
               <p className="text-muted-foreground mb-4">
-                32 Bishop Street, Birmingham B15 1EP, United Kingdom
+                146 Resource Center Parkway, Birmingham, AL 35242, United States
               </p>
               <Button 
-                onClick={() => window.open('https://maps.google.com/?q=32+Bishop+Street+Birmingham+B15+1EP', '_blank')}
+                onClick={() => window.open('https://maps.google.com/?q=146+Resource+Center+Parkway+Birmingham+AL+35242', '_blank')}
               >
                 <Car className="h-4 w-4 mr-2" />
                 View on Google Maps
